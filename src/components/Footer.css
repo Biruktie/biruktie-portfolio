@@ -1,0 +1,27 @@
+.footer {
+  background: #0F172A;
+  color: #E2E8F0;
+  padding: 24px 0;
+  text-align: center;
+  border-top: 2px solid #6366F1;
+}
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+.footer-social {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 0.5rem;
+}
+.footer-link {
+  color: #22D3EE;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+.footer-link:hover {
+  color: #FACC15;
+}

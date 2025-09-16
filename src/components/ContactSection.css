@@ -1,0 +1,23 @@
+.contact {
+  background: #0F172A;
+  color: #E2E8F0;
+  padding: 60px 0;
+  text-align: center;
+}
+.contact-title {
+  color: #6366F1;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+.contact-info {
+  font-size: 1.2rem;
+}
+.contact-link {
+  color: #22D3EE;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+.contact-link:hover {
+  color: #FACC15;
+}

@@ -1,0 +1,70 @@
+.about-me {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 80px 20px; /* more breathing room, adds left/right padding for mobile */
+  display: flex;
+  justify-content: center;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 3rem; /* slightly more space between image and text */
+  max-width: 1000px;
+  margin: 0 auto;
+  flex-wrap: wrap; /* ensures stacking on small screens */
+  text-align: left;
+}
+
+.about-photo img {
+  border-radius: 50%;
+  border: 4px solid #6366f1;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  background: #1e293b;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4); /* adds depth */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-photo img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5); /* interactive feel */
+}
+
+.about-text h2 {
+  color: #facc15;
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.about-text p {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  line-height: 1.6; /* better readability */
+  max-width: 600px; /* avoids text stretching too wide on large screens */
+}
+
+.about-highlight {
+  color: #22d3ee;
+  font-weight: 700;
+}
+
+/* --- Responsive adjustments --- */
+@media (max-width: 768px) {
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .about-photo img {
+    width: 180px;
+    height: 180px;
+  }
+
+  .about-text p {
+    max-width: 100%;
+  }
+}
