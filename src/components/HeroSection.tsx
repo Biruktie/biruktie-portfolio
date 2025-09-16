@@ -23,11 +23,15 @@ const HeroSection: React.FC = () => {
           </p>
           <div className="hero-cta">
             <a href="#projects" className="btn btn-primary">
-              <FaFolderOpen style={{ marginRight: '8px', verticalAlign: 'middle' }} />
+              <FaFolderOpen
+                style={{ marginRight: "8px", verticalAlign: "middle" }}
+              />
               See My Projects
             </a>
             <a href="#contact" className="btn btn-secondary">
-              <FaHandshake style={{ marginRight: '8px', verticalAlign: 'middle' }} />
+              <FaHandshake
+                style={{ marginRight: "8px", verticalAlign: "middle" }}
+              />
               Hire Me
             </a>
           </div>
@@ -42,7 +46,7 @@ const HeroSection: React.FC = () => {
         >
           <div className="hero-photo">
             <img
-              src="/photo_2025-09-16_01-28-20.jpg"
+              src="/biruktie-portfolio/photo_2025-09-16_01-28-20.jpg"
               alt="Biruktawit Asebelign"
               className="hero-img"
             />
