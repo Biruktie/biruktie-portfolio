@@ -46,7 +46,7 @@ const HeroSection: React.FC = () => {
         >
           <div className="hero-photo">
             <img
-              src="/biruktie-portfolio/mypic.jpg"
+              src="./mypic.jpg"
               alt="Biruktawit Asebelign"
               className="hero-img"
             />

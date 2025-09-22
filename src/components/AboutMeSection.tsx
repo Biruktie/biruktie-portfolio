@@ -20,7 +20,7 @@ const AboutMeSection: React.FC = () => {
           transition={{ duration: 0.6, delay: 0.2 }}
           viewport={{ once: true }}
         >
-          <img src="/photo_2025-09-16_01-28-20.jpg" alt="Biruktawit" />
+          <img src="./mypic.jpg" alt="Biruktawit" />
         </motion.div>
 
         {/* Text with staggered animation */}
